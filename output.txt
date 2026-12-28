@@ -1,0 +1,48 @@
+Welcome to Garissa Fish Stall!
+Owner: Ali
+Location: Garissa
+Price per kilogram: KES 350
+==============================
+       MARKET STALL CARD
+==============================
+Owner: Ali
+Stall: Garissa Fish Stall
+Town: Garissa
+Phone: Not available
+==============================
+
+PRICE CALCULATION
+7 kg of fish costs: KES 2450
+
+DISCOUNT CALCULATION
+10 kg original price: KES 3500
+10 kg discounted price: KES 3150
+
+FISH PRICE LIST
+------------------------------
+1 kg = KES 350
+2 kg = KES 700
+3 kg = KES 1050
+4 kg = KES 1400
+5 kg = KES 1750
+6 kg = KES 2100
+7 kg = KES 2450
+8 kg = KES 2800
+9 kg = KES 3150
+10 kg = KES 3150
+11 kg = KES 3465
+12 kg = KES 3780
+
+TODAY'S SALES
+------------------------------
+Fish sold: 14 kg
+Original total: KES 4900
+Sales after discount: KES 4410
+Market advice: Great day!
+
+SOLAR PANEL SAVINGS
+------------------------------
+Solar panel cost: KES 12000
+Weekly savings: KES 1500
+Total savings: KES 12000
+Weeks needed: 8 weeks
